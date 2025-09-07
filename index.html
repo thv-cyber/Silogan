@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+  <title>Welcome to my Silogan</title>
+
+</head>
+
+<body>
+
+<h1 class="welcome"> Welcome to my Silogan</h1>
+
+<h2 class="menu"> Menu</h2>
+
+<!-- separates the price from the food's css instruction -->
+<p>Tapsilog <span class="price"> $10</span></p>
+<p>Hotsilog <span class="price">$10 </span></p>
+<p>Longsilog <span class="price">$10 </span></p>
+
+<div style="text-align: center">
+  <img class="img" src="img/tapsilog.jpg" height="230" width="340">
+</div>
+
+<h2 class="Drink"> Drinks</h2>
+
+<p>Tea <span class="price"> $6</span></p>
+<p>Coffee <span class="price"> $6</span> </p>
+<p>Orange Juice <span class="price"> $8 </span></p>
+<p>Pineapple Juice <span class="price">$8 </span></p>
+
+<div style="text-align: center">
+<img class="img" src="img/drink.jpg" height="230" width="340">
+</div>
+
+<h2 class="platters"> Platters</h2>
+
+<p>Silog Overload (4-5) <span class="price">$35</span></p>
+<p>Extra Rice Platter (5-6) <span class="price">$45 </span></p>
+<p>Boodle Fight (7-8) <span class="price"> $60 </span> </p>
+
+
+<div style="text-align: center">
+  <img class="img" src="img/boodle.jpg" height="230" width="340">
+</div>
+
+<h2 class="follow"> Follow Us</h2>
+
+<!-- Proceeds to the link when clicked -->
+<div class="social">
+  <a href="https://www.facebook.com" style="text-decoration: none">
+  <button class="facebook">Facebook</button>
+  </a>
+  <a href="https://www.twitter.com" style="text-decoration: none">
+    <button class="facebook"> Twitter</button>
+  </a>
+</div>
+
+<!-- change in appearance when cursor hovers in some texts or buttons -->
+<!-- add shadows and smooth transitions -->
+<style>
+  p {
+    font-family: "Dubai Medium";
+    font-size: 20px;
+    text-align: center;
+  }
+  p:hover {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .welcome {
+    text-align: center;
+    background-color: burlywood;
+    font-size: 50px;
+    font-family: "Dubai Medium";
+    color: white;
+  }
+  .menu {
+    text-align: center;
+    font-family: "Dubai Light";
+    font-size: 30px;
+    background-color: burlywood;
+    color: white;
+  }
+  .Drink {
+    text-align: center;
+    font-family: "Dubai Light";
+    font-size: 30px;
+    background-color: burlywood;
+    color: white;
+  }
+  .platters {
+    text-align: center;
+    font-family: "Dubai Light";
+    font-size: 30px;
+    background-color: burlywood;
+    color: white;
+  }
+  .menu:hover {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .Drink:hover {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .platters:hover {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .price {
+    text-align: center;
+    font-family: "Dubai Light";
+    font-size: 15px;
+    margin-left: 20px;
+  }
+  .follow:hover {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .img {
+    box-shadow: 3px 3px 3px black;
+  }
+
+  .follow {
+    text-align: center;
+    font-family: "Dubai Light";
+    font-size: 30px;
+    background-color: burlywood;
+    color: white;
+  }
+
+
+  .facebook {
+    display: block;
+    text-align: center;
+    font-family: "Dubai Light";
+    font-size: 25px;
+    font-weight: bold;
+    background-color: burlywood;
+    color: white;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin: 0 auto 15px auto;
+    border: none;
+  }
+  .facebook:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    transition: 0.5s;
+    opacity: 0.8;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.20);
+    transition: 0.20s;
+  }
+body {
+  background-color: #f4dab6;
+}
+</style>
+
+</body>
+</html>
